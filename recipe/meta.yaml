@@ -1,5 +1,5 @@
 {% set name = "fisher" %}
-{% set version = "0.1.15" %}
+{% set version = "0.2.0" %}
 
 package:
   name: "{{ name|lower }}"
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/brentp/fishers_exact_test/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: be3c7151f59a13e540b9ea88ca77548314944efae7cc559e25afa954bd4e32a5
+  sha256: 5d13010e81e874c18dc3ae34443a6ad36a198b31d5729d7d32e785e7a50440eb
 
 build:
-  number: 3
+  number: 0
   script:
     - "{{ PYTHON }} -m pip install . --no-deps --ignore-installed"
 
